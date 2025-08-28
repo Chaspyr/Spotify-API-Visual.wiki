@@ -1,3 +1,4 @@
+# Inhoudsopgave
 * [Introductie](https://github.com/casperdennijs/Spotify-API-Visual/wiki/Introductie)
 * [Spotify API](https://github.com/casperdennijs/Spotify-API-Visual/wiki/Spotify-API)
 * [Design](https://github.com/casperdennijs/Spotify-API-Visual/wiki/Design)
