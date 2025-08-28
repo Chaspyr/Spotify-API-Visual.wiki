@@ -6,3 +6,5 @@ Ik wou een poster die niet al te veel elementen er in had zitten, want de kern v
 
 https://www.figma.com/proto/DghE0PCf93YX38DuBYPFwe/Your-Spotify-Festival?node-id=0-1&t=SR5McxXQlCl8WJlk-1
 <img style="width: 100%" alt="Posters" src="https://github.com/user-attachments/assets/c2bf646d-9794-4ce6-8ee9-6297cd055f03" />
+
+**Volgende pagina:** [Back-end](https://github.com/casperdennijs/Spotify-API-Visual/wiki/Back-end)
