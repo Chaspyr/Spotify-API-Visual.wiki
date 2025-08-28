@@ -5,4 +5,4 @@ Ik heb ook nog niet heel veel ervaring in het online zetten van een Node.js appl
 Verder dient deze opdracht ook als ruimte om meer ervaring op te doen in vormgeving op het gebied van UI/UX gezien een digitale poster een vrij unieke manier element is.
 
 **Volgende pagina:**
-[Design](https://github.com/casperdennijs/Spotify-API-Visual/wiki/Design)
+[Spotify API](https://github.com/casperdennijs/Spotify-API-Visual/wiki/Spotify-API)
