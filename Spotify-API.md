@@ -5,3 +5,5 @@ Je moet als allereerst een /login route aanmaken in je applicatie, deze route je
 Wanneer je op https://accounts.spotify.com/authorize terecht komt weet Spotify dat jouw applicatie contact met de API wil maken. Nu ga je inloggen als gebruiker om toegang te geven tot jouw applicatie zijn connectie met hun API. Wanneer je ingelogd bent stuurt Spotify jouw gebruikers access token mee en ziet de applicatie dat je verbonden bent. Met die access token kan de server een oproep doen naar hun endpoint met jouw data.
 
 Deze oproep naar data wordt gedaan na het inloggen, Spotify stuurt je dan terug naar je eigen /callback route die vervolgens met je access token naar data vraagt, in dit geval dus je meest geluisterde artiesten. Met deze data heb ik de poster gevuld met artiesten die de gebruiker het meest beluisterd heeft en zo lineups samengesteld.
+
+**Volgende pagina:** [Design](https://github.com/casperdennijs/Spotify-API-Visual/wiki/Design)
