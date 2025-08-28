@@ -9,6 +9,8 @@
 * https://ejs.co/#install
 * https://www.npmjs.com/package/dotenv/v/8.2.0
 * https://stackoverflow.com
+* https://developer.mozilla.org
+* https://css-tricks.com
 * https://www.pexels.com
 * https://www.pexels.com/photo/blue-textile-1078981
 * https://www.pexels.com/photo/fireworks-during-night-time-1317365
