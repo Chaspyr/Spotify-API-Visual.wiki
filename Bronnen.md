@@ -8,6 +8,7 @@
 * https://expressjs.com/en/starter/static-files.html
 * https://ejs.co/#install
 * https://www.npmjs.com/package/dotenv/v/8.2.0
+* https://www.npmjs.com/package/express-session
 * https://stackoverflow.com
 * https://developer.mozilla.org
 * https://css-tricks.com
