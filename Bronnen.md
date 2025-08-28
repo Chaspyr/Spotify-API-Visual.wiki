@@ -7,6 +7,7 @@
 * https://expressjs.com/en/guide/using-template-engines.html
 * https://expressjs.com/en/starter/static-files.html
 * https://ejs.co/#install
+* https://www.npmjs.com/package/dotenv/v/8.2.0
 * https://stackoverflow.com
 * https://www.pexels.com
 * https://www.pexels.com/photo/blue-textile-1078981
