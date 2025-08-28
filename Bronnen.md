@@ -1,3 +1,4 @@
+**De volgende bronnen heb ik gebruikt om te komen waar ik nu ben met mijn applicatie:**
 * https://www.instafest.app/home
 * https://www.figma.com
 * https://developer.spotify.com/documentation/web-api/tutorials/code-flow
