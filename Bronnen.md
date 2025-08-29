@@ -12,6 +12,7 @@
 * https://stackoverflow.com
 * https://developer.mozilla.org
 * https://css-tricks.com
+* https://www.w3schools.com
 * https://www.pexels.com
 * https://www.pexels.com/photo/blue-textile-1078981
 * https://www.pexels.com/photo/fireworks-during-night-time-1317365
