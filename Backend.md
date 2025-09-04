@@ -99,4 +99,4 @@ app.get('/demo', (req, res) => {
 });
 ```
 
-**Volgende pagina:** [Front-end](https://github.com/casperdennijs/Spotify-API-Visual/wiki/Front-end)
+**Volgende pagina:** [Front-end](https://github.com/casperdennijs/Spotify-API-Visual/wiki/Frontend)
